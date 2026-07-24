@@ -67,9 +67,7 @@ rate, early stopping на валидационных запросах):
 
 ```bash
 pip install -r requirements.txt
-marimo edit ltr_mslr.py
-# классический вид:
-marimo export ipynb ltr_mslr.py -o ltr_mslr.ipynb --include-outputs
+jupyter notebook
 ```
 
 Датасет (несколько сотен МБ) скачивается и кэшируется в `data/`
@@ -79,7 +77,6 @@ marimo export ipynb ltr_mslr.py -o ltr_mslr.ipynb --include-outputs
 ## Структура
 
 ```
-ltr_mslr.py       # исходник (marimo, чистый Python)
 ltr_mslr.ipynb    # экспорт с выводами для просмотра на GitHub
 img/              # графики
 requirements.txt
